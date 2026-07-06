@@ -1,0 +1,13 @@
+.org-box{
+    background:white;
+    border:2px solid #16B100;
+    border-radius:10px;
+    padding:15px 25px;
+    transition:.3s;
+}
+
+.org-box:hover{
+    background:#16B100;
+    color:white;
+}
+

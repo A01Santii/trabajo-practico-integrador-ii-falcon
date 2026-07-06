@@ -1,0 +1,29 @@
+.carrera-card{
+    border-left:6px solid #16B100;
+    transition:.3s;
+    border-radius:15px;
+    padding:25px;
+    background:white;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.carrera-card:hover{
+    transform:translateY(-5px);
+}
+
+.carrera-code{
+    background:#16B100;
+    color:white;
+    padding:4px 12px;
+    border-radius:30px;
+    font-size:.8rem;
+}
+
+.nav-tabs .nav-link.active{
+    background:#16B100;
+    color:white;
+}
+
+.nav-tabs .nav-link{
+    color:#234754;
+}

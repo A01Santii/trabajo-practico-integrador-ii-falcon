@@ -1,0 +1,16 @@
+.form-control:focus,
+.form-select:focus{
+    border-color:#16B100;
+    box-shadow:0 0 0 .2rem rgba(22,177,0,.2);
+}
+
+.contacto-info li{
+    margin-bottom:18px;
+    font-size:1.05rem;
+}
+
+.contacto-info i{
+    color:#16B100;
+    margin-right:10px;
+    font-size:1.2rem;
+}

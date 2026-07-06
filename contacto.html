@@ -41,7 +41,57 @@
     </header>
 
     <main>
-        
+        <section class="page-header-contacto">
+            <div class="container py-5">
+                <p class="eyebrow mb-2">Contacto</p>
+                <h1 class="display-font">Hablemos</h1>
+            </div>
+        </section>
+
+        <section class="container my-5">
+            <div class="row g-5">
+
+                <!-- ===================== FORMULARIO ===================== -->
+                <div class="col-lg-7">
+                    <h2 class="display-font mb-4">Envianos tu consulta</h2>
+
+                    <form class="row g-3 needs-validation" novalidate>
+                        <div class="col-md-6">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="nombre" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="apellido" class="form-label">Apellido</label>
+                            <input type="text" class="form-control" id="apellido" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="telefono" class="form-label">Teléfono</label>
+                            <input type="tel" class="form-control" id="telefono">
+                        </div>
+                        <div class="col-12">
+                            <label for="carreraInteres" class="form-label">Carrera de interés</label>
+                            <select class="form-select" id="carreraInteres">
+                                <option selected>Seleccioná una tecnicatura</option>
+                                <option>Química Industrial</option>
+                                <option>Mecatrónica</option>
+                                <option>Telecomunicaciones</option>
+                                <option>Desarrollo de Software Multiplataforma</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-ipf-primary">Enviar consulta</button>
+                        </div>
+                    </form>
+                </div>
+
     </main>
 
     <footer class="ipf-footer py-4 bg-body-tertiary">

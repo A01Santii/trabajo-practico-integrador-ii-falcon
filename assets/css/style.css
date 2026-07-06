@@ -1,0 +1,50 @@
+.navbar-ipf{
+    border-bottom: 3px solid #16B100;
+    box-shadow: 0 2px 10px rgba(0,0,0,.08);
+}
+
+.nav-link{
+    position: relative;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.nav-link::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:2px;
+    background:#16B100;
+    transition:.3s;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after{
+    width:100%;
+}
+
+.nav-link:hover{
+    color:#16B100 !important;
+}
+
+.ipf-footer{
+    border-top:4px solid #16B100;
+    background:#234754 !important;
+    color:white;
+}
+
+.ipf-footer a{
+    color:#9cff88;
+    text-decoration:none;
+}
+
+.ipf-footer a:hover{
+    text-decoration:underline;
+}
+
+::selection{
+    background:#16B100;
+    color:white;
+}
